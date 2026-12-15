@@ -56,7 +56,9 @@
         {
           "faceIDPermission": "SafePay uses Face ID to let you sign in securely and approve payments."
         }
-      ]
+      ],
+      "expo-asset",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,
