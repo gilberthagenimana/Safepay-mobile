@@ -4,7 +4,7 @@
     "slug": "safepay-ai",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/safapaylogo.png",
+    "icon": "./assets/images/safapaylogo-square.png",
     "scheme": "safepay",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -12,15 +12,17 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.safepay.ai"
     },
-    "android": {
-      "package": "com.safepay.ai",
-      "adaptiveIcon": {
-        "backgroundColor": "#FFFFFF",
-        "foregroundImage": "./assets/images/safapaylogo.png"
-      },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
-    },
+   
+"android": {
+  "package": "com.safepay.ai",
+  "adaptiveIcon": {
+    "backgroundColor": "#FFFFFF",
+    "foregroundImage": "./assets/images/safapaylogo-square.png"
+  },
+  "edgeToEdgeEnabled": true,
+  "predictiveBackGestureEnabled": false
+},
+
     "web": {
       "output": "static",
       "favicon": "./assets/images/safapaylogo.png"
